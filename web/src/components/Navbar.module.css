@@ -1,0 +1,3 @@
+.nav { display: flex; gap: 1rem; padding: 1rem 2rem; }
+.link { color: var(--cor-texto); text-decoration: none; }
+.active { color: var(--cor-primaria); font-weight: 600; }

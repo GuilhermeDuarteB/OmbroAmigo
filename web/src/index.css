@@ -1,0 +1,14 @@
+:root {
+  --cor-primaria: #4f7cac;
+  --cor-fundo: #f7f9fc;
+  --cor-texto: #1f2933;
+  --raio: 12px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, sans-serif;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+}
